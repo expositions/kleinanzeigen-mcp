@@ -1,4 +1,21 @@
-.venv/
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+.venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Geheimnisse (vorsorglich)
+.env
+.env.*
+*.pem
+*.key
+
+# System
+.DS_Store
+
+# Bericht des Veroeffentlichungschecks
 veroeffentlichungscheck/
